@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kadın Doğum ve Yenidoğan Hastanesi · İç Mekân Renderları</title>
+<meta name="description" content="Kadın Doğum ve Yenidoğan Hastanesi projesinin 20 iç mekân renderı.">
+<meta property="og:title" content="Kadın Doğum ve Yenidoğan Hastanesi · İç Mekân Renderları">
+<meta property="og:description" content="20 iç mekân renderı, A1 render paftasıyla aynı numaralarla.">
+<meta property="og:image" content="https://beratserdar068-wq.github.io/RENDERLER/r/01.jpg">
+<meta property="og:url" content="https://beratserdar068-wq.github.io/RENDERLER/">
+<meta name="theme-color" content="#efe9e1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a student's render catalogue, calm and warm
+   IDEA the printed render board (Pafta 02) turned into a phone-friendly catalogue, same numbering
+   PICTURE the renders themselves; each section opens with one large render
+   COLOUR warm paper ground, walnut ink, terracotta accent from the poster; night = walnut dark
+   TYPE Caladea bold (poster headings) + Inter
+   LAYOUT laptop: 4-col grid, lead render spans 2x2; phone: one column, tap opens full-screen viewer */
+:root{color-scheme:light dark;--bg:light-dark(#efe9e1,#1d1814);--panel:light-dark(#f8f4ef,#28211c);--ink:light-dark(#2b2522,#f1e8de);--mute:light-dark(#6b5f55,#b9aa9a);--acc:light-dark(#8c4a3b,#e0a08c);--line:light-dark(#d8cec2,#3d332b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{padding-bottom:12px}
+h1{font:700 clamp(30px,4.4vw,48px)/1.05 Caladea,Georgia,serif;letter-spacing:-.01em;margin:0 0 10px}
+.sub{color:var(--mute);margin:0;max-width:62ch}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.toc a{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--panel)}
+.toc a:hover{border-color:var(--acc);color:var(--acc)}
+section.band{padding-top:20px}
+h2{font:700 clamp(22px,2.6vw,28px)/1.15 Caladea,Georgia,serif;margin:0 0 4px}
+.sec-sub{color:var(--mute);font-size:15px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.grid figure.lead{grid-column:span 6;grid-row:span 2}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+figure button{all:unset;cursor:zoom-in;display:block;position:relative;flex:1;min-height:0}
+figure button:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+figure img{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+figure.lead img{aspect-ratio:auto;min-height:100%}
+.no{position:absolute;left:10px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font:600 14px/30px Inter,sans-serif;text-align:center}
+figcaption{padding:10px 12px 12px}
+figcaption b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+figcaption span{display:block;color:var(--mute);font-size:13px;line-height:1.4;margin-top:2px}
+.lead figcaption b{font-size:17px}
+.lead figcaption span{font-size:14px}
+footer.band{color:var(--mute);font-size:14px;padding-top:8px}
+#lb{position:fixed;inset:0;z-index:20;background:#120e0b;color:#f1e8de;display:flex;flex-direction:column}
+#lb[hidden]{display:none!important}
+#track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 56px) max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px))}
+.slide img{display:block;width:100%;max-height:calc(100svh - 190px);object-fit:contain}
+.slide p{margin:12px auto 0;max-width:70ch;font-size:15px;line-height:1.45;text-align:center}
+.slide p b{display:block;font-size:17px}
+.bar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 8px) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px))}
+.bar span{font-size:14px;color:#cbbfb2}
+.nav{display:flex;justify-content:center;gap:12px;padding:8px 16px calc(env(safe-area-inset-bottom,0px) + 14px)}
+#lb button{min-width:44px;min-height:44px;border:1px solid #5a4c41;background:#241d18;color:#f1e8de;border-radius:6px;font:500 15px Inter,sans-serif;padding:0 16px;cursor:pointer}
+#lb button:hover{border-color:#e0a08c}
+@media(max-width:900px){.grid figure.lead{grid-column:span 12;grid-row:auto}figure.lead img{aspect-ratio:16/9}.s3,.s4,.s6{grid-column:span 6}}
+@media(max-width:600px){.grid{gap:12px}.s3,.s4,.s6{grid-column:span 12}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Kadın Doğum ve Yenidoğan Hastanesi</h1>
+  <p class="sub">İç mekân renderları. Numaralar A1 render paftasıyla aynıdır. Büyük görmek için bir görsele dokunun.</p>
+  <ul class="toc" id="toc"></ul>
+</div></header>
+<main id="main"></main>
+<footer class="band"><div class="wrap">20 render, 4 bölüm. Kat bilgileri proje çizimlerine göredir.</div></footer>
+
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Render görüntüleyici">
+  <div id="track"></div>
+  <div class="bar"><span id="cnt"></span><button id="close" type="button" aria-label="Kapat">Kapat</button></div>
+  <div class="nav"><button id="prev" type="button">← Önceki</button><button id="next" type="button">Sonraki →</button></div>
+</div>
+
+<script>
+{
+const R = [
+  ['Giriş holü ve bekleme', 'Zemin kat', 'Ahşap çıtalı asma tavan, altıgen desenli zemin ve tutamaklı duvarlar boyunca bekleme koltukları.'],
+  ['Danışma bankosu', 'Zemin kat', 'Arkadan aydınlatılan oniks kaplı, dalgalı danışma bankosu.'],
+  ['1. kat koridoru', '1. kat', 'Asansörlere, gebe okuluna ve yemekhaneye yönlendiren asma tabela; dalgalı zemin bandı.'],
+  ['Koridor', '', 'Ahşap lambri, tutamak ve dalgalı zemin; tavandaki eğri gizli ışık yolu gösterir.'],
+  ['Koridor ve bekleme cebi', '', 'Dalgalı asma tavan ve zemin deseni koridoru genişleyen bir bekleme alanına bağlar.'],
+  ['Muayene odası: hazırlık tezgâhı', 'Zemin kat', 'Meşe dolaplar, çift lavabolu tezgâh ve perdeyle ayrılan muayene bölümü.'],
+  ['Hekim odası', '', 'Anne figürlü mermer duvar, halka sarkıt aydınlatma ve mermer tezgâhlı çalışma masası.'],
+  ['Muayene odası', 'Zemin kat', 'Tavan rayına asılı perdeyle ayrılan muayene masası, ultrason ünitesi ve ahşap kaplı duvar.'],
+  ['Hekim odası', '', 'Gizli ışıklı raflar, ahşap kapı ve pencere önünde çalışma masası.'],
+  ['Hekim odası: bekleme köşesi', '', 'Çalışma masasından bekleme köşesine bakış; sıcak ışık ve doğal tonlar.'],
+  ['Sezaryen ameliyathanesi', '3. kat', 'Laminer akışlı tavan, tavan askılı cihaz kolonları ve ameliyat lambaları.'],
+  ['Ameliyathane: yenidoğan resüsitasyon alanı', '3. kat', 'Ameliyathanenin içinde, medikal gaz panelli yenidoğan resüsitasyon ünitesi.'],
+  ['Gözlem odası', 'Zemin kat', 'Perdelerle bölünen yatak alanları, monitörler ve gün ışığı alan bant pencereler.'],
+  ['Gözlem odası', 'Zemin kat', 'Yatak başı panelleri ve yüksek pencerelerden gelen gün ışığı.'],
+  ['Tek kişilik hasta odası', '2. kat', 'Gizli ışıklı ahşap tavan, ahşap yatak başı paneli, bebek beşiği ve geniş pencere.'],
+  ['Tek kişilik hasta odası: refakatçi alanı', '2. kat', 'Çıtalı TV duvarı, refakatçi koltuğu ve bebek beşiği.'],
+  ['Süit oda: oturma bölümü', '2. kat', 'Ceviz bölme duvarın arkasında yatak; önünde köşe koltuk ve TV.'],
+  ['Süit hasta odası', '2. kat', 'Geniş pencereler, anne figürlü yatak başı paneli, bebek beşiği ve refakatçi koltuğu.'],
+  ['Süit hasta odası', '2. kat', 'Ceviz dolaplar, lavabo nişi ve oda içi giriş koridoru; ahşap çıtalı tavan.'],
+  ['Süit hasta odası: refakatçi köşesi', '2. kat', 'Pencere önünde refakatçi koltuğu, puf ve duvara asılı TV.']
+];
+const S = [
+  ['giris', 'Giriş holü ve koridorlar', 'Sıcak ahşap, dalgalı zemin ve tavan formlarıyla yön bulmayı kolaylaştıran ortak alanlar.', 1, 5],
+  ['poliklinik', 'Poliklinik ve hekim odaları', 'Muayene odaları ve hekim odaları: doğal tonlar, perdeyle ayrılan muayene bölümleri.', 6, 10],
+  ['klinik', 'Ameliyathane ve gözlem', 'Hijyenik, açık renkli yüzeyler; ameliyathanede yenidoğan resüsitasyon alanı.', 11, 14],
+  ['odalar', 'Hasta odaları', 'Anne ve bebeğin birlikte kaldığı tek kişilik ve süit odalar.', 15, 20]
+];
+const pad = n => String(n).padStart(2, '0');
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fl = r => r[1] ? ' · ' + r[1] : '';
+document.getElementById('toc').innerHTML = S.map(s => `<li><a href="#${s[0]}">${esc(s[1])}</a></li>`).join('');
+document.getElementById('main').innerHTML = S.map(([id, t, d, a, b]) => {
+  const items = [];
+  for (let n = a; n <= b; n++) {
+    const r = R[n - 1];
+    const k = b - a + 1, cls = k === 5 ? (n === a ? 'lead' : 's3') : k === 4 ? 's6' : 's4';
+    items.push(`<figure class="${cls}"><button type="button" data-i="${n - 1}" aria-label="${esc(n + '. ' + r[0])} – büyüt">
+      <img src="r/${pad(n)}.jpg" alt="${esc(r[0] + fl(r) + '. ' + r[2])}" loading="${n <= 5 ? 'eager' : 'lazy'}"><span class="no">${n}</span></button>
+      <figcaption><b>${n}. ${esc(r[0])}</b><span>${esc((r[1] ? r[1] + '. ' : '') + r[2])}</span></figcaption></figure>`);
+  }
+  return `<section class="band" id="${id}"><div class="wrap"><h2>${esc(t)}</h2><p class="sec-sub">${esc(d)}</p><div class="grid">${items.join('')}</div></div></section>`;
+}).join('');
+
+const lb = document.getElementById('lb'), track = document.getElementById('track'), cnt = document.getElementById('cnt');
+track.innerHTML = R.map((r, i) => `<div class="slide"><img src="r/${pad(i + 1)}.jpg" alt="${esc(r[0])}" loading="lazy"><p><b>${i + 1}. ${esc(r[0])}</b>${esc((r[1] ? r[1] + '. ' : '') + r[2])}</p></div>`).join('');
+let cur = 0, last = null;
+const go = (i, smooth) => { cur = Math.max(0, Math.min(R.length - 1, i)); track.scrollTo({left: cur * track.clientWidth, behavior: smooth ? 'smooth' : 'instant'}); cnt.textContent = (cur + 1) + ' / ' + R.length; };
+const open = i => { last = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; go(i, false); document.getElementById('close').focus(); };
+const close = () => { lb.hidden = true; document.body.style.overflow = ''; if (last) last.focus(); };
+document.getElementById('main').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) open(+b.dataset.i); });
+document.getElementById('close').onclick = close;
+document.getElementById('prev').onclick = () => go(cur - 1, true);
+document.getElementById('next').onclick = () => go(cur + 1, true);
+let tm = null;
+track.addEventListener('scroll', () => { clearTimeout(tm); tm = setTimeout(() => { cur = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); cnt.textContent = (cur + 1) + ' / ' + R.length; }, 80); });
+document.addEventListener('keydown', e => {
+  if (lb.hidden) return;
+  if (e.key === 'Escape') close();
+  else if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1, true); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1, true); }
+});
+}
+</script>
+</body>
+</html>
